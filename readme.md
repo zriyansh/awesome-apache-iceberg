@@ -267,6 +267,7 @@ Apache Iceberg is an open table format for huge analytic datasets that provides 
 - **DQOps** - Data quality monitoring with native Iceberg support
 - **Rakuten SixthSense** - Purpose-built observability for Iceberg
 - **AWS CloudWatch Integration** - Lambda-based metrics collection
+- **[IceGraph](https://github.com/YanivZalach/IceGraph)** - Read-only debugger that visualizes table metadata, snapshots, manifests, and data files as an interactive graph
 
 ### Development Tools
 - **[Ducklake](https://github.com/ziwon/ducklake)** - Lightweight data lake with DuckDB (100+ stars)
